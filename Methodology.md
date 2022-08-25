@@ -42,3 +42,4 @@ Three tests were performed to test how the microbiota affect _Plasmodium_ develo
 
 * A rodent malarial model was used to investigate whether gut microbiota affects vector competence.
 * RNA interference was used to check whether _S. ureilytica_ prevented _Plasmodium_ development through activation of the mosquito's immune system.
+* The final test investigated whether _S. ureilytica_ inhibited parasite development before the oocyte stage.
