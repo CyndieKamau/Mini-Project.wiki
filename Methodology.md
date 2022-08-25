@@ -24,9 +24,6 @@ This method was then used for maintenance of the mosquitoes, which were being su
 
 Extraction of the midgut DNA occurred, with the 16S rDNA deep sequenced to examine the composition of the gut microbiota.
 
-
-The _Serratia_ genus had the highest abundance across the 3 populations.
-
 Culturing of bacteria was also done to confirm the deep sequencing results.
 
 The isolated strains were further sequenced, with phylogenomic analysis performed to identify the bacteria species. 
