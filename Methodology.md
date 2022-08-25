@@ -24,6 +24,8 @@ This method was then used for maintenance of the mosquitoes, which were being su
 
 Extraction of the midgut DNA occurred, with the 16S rDNA deep sequenced to examine the composition of the gut microbiota.
 
-The three populations shared 10 bacteria  
+The three populations had different compositions, but a few taxa dominated across the entire population and they all shared 10 bacteria genera. This is illustrated below.
+
+  
 
 
