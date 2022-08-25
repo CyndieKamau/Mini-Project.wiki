@@ -9,4 +9,4 @@ The bacteria can also be effectively transmitted across the mosquito populations
 
 However, the release of genetically modified bacteria into the environment raises regulatory concerns. 
 
-There is, therefore, a need to find a naturally-occurring symbiotic bacteria with effective anti_Plasmodium_ activity. 
+There is, therefore, a need to find a naturally-occurring symbiotic bacteria with effective anti-_Plasmodium_ activity. 
