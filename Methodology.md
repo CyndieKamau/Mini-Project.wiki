@@ -1,8 +1,29 @@
 # **Methodology**
 ***
 
-
 To test the competence of _S. ureilytica_ against _Plasmodium_ development, the following methodology and workflow was adopted.
 
-## 
+## **1. Determining the competence of _A. sinensis_ as a vector**
+
+To examine the composition of the gut microbiota, wild, blood-engorged female _A.sinensis_ mosquitoes from 3 regions namely;
+* Yunnan province (YN)
+* Jiangsu province (JS)
+* Liaoning province (LN)
+
+were field-caught and kept in sterile cups for analysis.
+
+### _**Development of the gut symbiotic bacteria enrichment method**_
+
+The wild mosquitoes were first sugar-fed to test the persistence of two non-symbiotic bacteria in the gut,_Escherichia coli_ and _Staphylococcus aureus_.
+
+They were both completely egested one day after the sugar-feeding, leaving behind the symbiotic bacteria.
+
+This method was then used for maintenance of the mosquitoes, which were being sugar-fed for 3 days for isolation of the gut symbiotic bacteria to be successful. 
+
+### _**Extraction and DNA analysis**_
+
+Extraction of the midgut DNA occurred, with the 16S rDNA deep sequenced to examine the composition of the gut microbiota.
+
+The three populations shared 10 bacteria  
+
 
