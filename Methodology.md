@@ -36,3 +36,9 @@ Culturing of bacteria was also done to confirm the deep sequencing results.
 The isolated strains were further sequenced, with phylogenomic analysis performed to identify the bacteria species. 
 
 
+## **2. Determining whether _S. ureilytica_ affects _Plasmodium_ development**
+
+Three tests were performed to test how the microbiota affect _Plasmodium_ development:
+
+* A rodent malarial model was used to investigate whether gut microbiota affects vector competence.
+* RNA interference was used to check whether _S. ureilytica_ prevented _Plasmodium_ development through activation of the mosquito's immune system.
