@@ -27,5 +27,12 @@ Extraction of the midgut DNA occurred, with the 16S rDNA deep sequenced to exami
 The three populations had different compositions, but a few taxa dominated across the entire population and they all shared 10 bacteria genera. This is illustrated below.
 
   
+![Screenshot from 2022-08-25 15-27-59](https://user-images.githubusercontent.com/63792575/186665028-8efaa490-ec32-4bbb-a48d-cca50388bb0d.png)
+
+The _Serratia_ genus had the highest abundance across the 3 populations.
+
+Culturing of bacteria was also done to confirm the deep sequencing results.
+
+The isolated strains were further sequenced, with phylogenomic analysis performed to identify the bacteria species. 
 
 
