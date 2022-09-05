@@ -1,5 +1,5 @@
 
-# **Presentation On How a Naturally-Occurring Symbiotic Bacteria Influences Mosquito's Resistance to _Plasmodium_ via Excretion of Antimalarial Lipase.**
+# **A natural symbiotic bacterium drives mosquito refractoriness to _plasmodium_ infection via secretion  of an antimalarial Lipase.**
 ***
 
 
