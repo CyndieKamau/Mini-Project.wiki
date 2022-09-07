@@ -1,5 +1,5 @@
 
-# **A natural symbiotic bacterium drives mosquito refractoriness to _plasmodium_ infection via secretion  of an antimalarial Lipase.**
+# **A natural symbiotic bacterium drives mosquito refractoriness to _plasmodium_ infection via secretion  of an antimalarial lipase.**
 ***
 
 
